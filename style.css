@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Stack+Sans+Notch:wght@200..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+body {
+
+    background-image: url("galaxy.jpg");
+    background-color: #cccccc;
+}
+h1 {
+    display: flex;
+    justify-content: center;
+    font-family: "Stack Sans Notch";
+    color: white;
+}
+
+#labelCount {
+
+    font-size: 10em;
+    display: flex;
+    justify-content: center;
+    font-family: "Poppins";
+    color: rgba(255,255,255,0.15);
+    -webkit-text-stroke: 0.5px rgba(255, 255, 255, 0.3);
+}
+.buttonContainer {
+
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+.buttons {
+
+    font-family: "Poppins";
+    padding: 10px 20px;
+    cursor: pointer;
+    background: rgba(255,255,255,0.10);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+    color: white;
+    border-radius: 20px;
+    transition: transform 0.4s;
+}
+
+.buttons:hover {
+
+    transform: scale(1.1);
+
+}
